@@ -8,14 +8,12 @@ CleanMyCar is a multi-surface mobility-care platform that connects car owners wi
 - Sample API contracts for discussion purposes
 - Diagram and screenshot placeholders that will be populated with redacted assets
 
-## Multi-App Architecture
-- **User App (Car Owners):** A React-based experience focused on frictionless booking, plan management, and wallet integration.
-- **Partner App:** Tailored React clients for Cleaning Associates, Detailing Vendors, and Workshop Providers to manage their jobs and earnings.
+- **User App (Car Owners):** A React + Capacitor-based experience focused on frictionless booking, plan management, and wallet integration, deployable as a cross-platform mobile app.
+- **Partner App:** Tailored React + Capacitor clients for Cleaning Associates, Detailing Vendors, and Workshop Providers to manage their jobs and earnings, also delivered as cross-platform mobile apps.
 - **Admin Dashboard:** An internal React dashboard where operations teams review analytics, approve partners, and monitor bookings.
 - **Backend Services:** Node.js + Express services organized into modules (Auth, Bookings, Partners, Admin) backed by MongoDB and secured with JWT-based access/refresh tokens.
 
-## Technology Snapshot
-- **Frontend:** React, TypeScript, TanStack Query, modern UI tooling
+- **Frontend:** React, Capacitor (for User/Partner apps), TypeScript, TanStack Query, modern UI tooling
 - **Backend:** Node.js, Express, modular service boundaries, messaging hooks
 - **Database:** MongoDB Atlas with managed backups and regional failover
 - **Security:** OTP-based challenge flows, JWT access/refresh layers, admin audit policies
